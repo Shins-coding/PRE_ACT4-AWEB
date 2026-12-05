@@ -1,0 +1,46 @@
+.intro {
+  margin: 28px 0 32px;
+  padding: 44px 48px;
+  background: linear-gradient(125deg, #223834 0%, #34544e 65%, #476e66 100%);
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(28, 46, 43, 0.12);
+  text-align: left;
+}
+
+.intro h1 {
+  margin: 0 0 10px;
+  font-family: 'DM Serif Display', Georgia, serif;
+  color: #f7faf9;
+  font-size: 2.55rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.intro p {
+  margin: 0;
+  color: #cfe0dc;
+  font-size: 0.92rem;
+  overflow-wrap: anywhere;
+}
+
+.intro a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.45);
+}
+
+.intro a:hover {
+  border-bottom-style: solid;
+}
+
+@media (max-width: 600px) {
+  .intro {
+    margin: 18px 0 24px;
+    padding: 30px 24px;
+  }
+
+  .intro h1 {
+    font-size: 1.85rem;
+  }
+}

@@ -1,0 +1,40 @@
+.not-found {
+  text-align: center;
+  padding-top: 56px;
+}
+
+.code {
+  margin: 0;
+  color: #3a6157;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 5.5rem;
+  line-height: 1;
+}
+
+h1 {
+  margin: 10px 0 8px;
+  color: #213833;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+}
+
+p {
+  color: #526461;
+}
+
+a {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #27433d;
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.18s ease;
+}
+
+a:hover {
+  background: #385e56;
+}

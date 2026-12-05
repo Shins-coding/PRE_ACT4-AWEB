@@ -1,0 +1,21 @@
+.interaction {
+  background: #e3ede9;
+  border: 1px solid #c9dbd4;
+  border-radius: 16px;
+  padding: 22px 26px;
+}
+
+.interaction .section-title {
+  margin-top: 0;
+  border-bottom-color: #c4d7d0;
+}
+
+.interaction p {
+  margin: 12px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1f332f;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
